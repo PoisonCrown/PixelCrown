@@ -25,12 +25,13 @@ An intuitive pixel tool for pixel artists!
 | **그리기** | 픽셀 퍼펙트, 좌우·상하 대칭, 디더링 그라데이션, 나만의 브러시 |
 | **애니메이션** | 태그, 연결된 셀, 어니언 스킨, 계속 재생되는 미리보기 |
 | **레이어** | 폴더, 합성 모드, 클리핑, 셀마다 넣는 아웃라인과 톤 효과 |
-| **파티클** | 불꽃·연기·비 프리셋, 움직이는 그대로 GIF로 내보내기 |
+| **파티클** | 불꽃·연기·비 프리셋, 움직이는 그림 쓰기, GIF로 내보내기 |
 | **타일맵** | 타일셋으로 맵 칠하기, 오토타일 47개 한 번에 내보내기 |
 | **유니티로 내보내기** | 조각, 피벗, 9-슬라이스, 피지컬 쉐이프, 파티클 프리팹 |
 | **파일** | `.aseprite` 열기와 저장, PNG·GIF·스프라이트 시트·JSON 내보내기 |
 | **색과 팔레트** | RGBA·그레이스케일·인덱스 모드, HSV·Lab·CMYK 색 설정 |
 | **화면 배치** | 끌어서 옮기고 붙이고 접는 패널, 바꿀 수 있는 단축키 |
+| **언어** | 한국어, English, 日本語 |
 
 ## 설치
 
@@ -53,7 +54,7 @@ An intuitive pixel tool for pixel artists!
 
 <br>
 
-PixelCrown is a free pixel art editor for 64-bit Windows. Drawing, animation, particles and tilemaps live in one app. The interface is in Korean.
+PixelCrown is a free pixel art editor for 64-bit Windows. Drawing, animation, particles and tilemaps live in one app. The interface is available in English, Japanese and Korean.
 
 - Opens and saves `.aseprite` files, and exports PNG, GIF, sprite sheets and JSON
 - Timeline with tags, linked cels, onion skin and a live preview
